@@ -1,0 +1,47 @@
+# Collage look, labels, guards and prompt forms
+
+The look and the two prompt forms of the VOX Style Video workflow (PLAYBOOK Sections 3 and 6). Seen live on the VideoExpress dev server on 2026-12-21.
+
+## Settings
+- Images: Image Type **Other** (never Human or Photorealistic), **Use Creative mode ON**, **Automatically enhance my image prompt OFF** (re-check right before each Create Image; editing the prompt can tick it again), Use Consistent Character OFF, public gallery OFF.
+- Clips: **Advanced Mode ON**, **Automatically enhance my video prompt OFF**, **Video Only (No Sound) ON**, **Manual Video Length ON** (3–10 s), Lipsync HD and Narration Video OFF, public gallery OFF.
+
+## Image prompt: four parts, one flowing block
+1. **Scene:** one hero element, one to three supporting elements, any label with its exact text on a paper carrier, "generous negative space", and "The [object] is the hot red accent."
+2. **Style:** "Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows."
+3. **Palette:** "Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary."
+4. **Closer:** "NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "[labels]". Premium Vox-style investigative documentary collage, [16:9 or 9:16], ultra-detailed, 8K." With no label: "no text."
+
+## Labels
+- One per image, one to three words, capitals, on a paper carrier (stamp box, typewriter strip, torn headline, price tag), the same text in the scene and the closer.
+- In testing JUNE 1858, CHOLERA, £3,000,000 and 82 MILES were exact in the image and after animation; CHLORIDE OF LIME came out with a slightly garbled "of".
+
+## One red accent
+Name the single red object in the scene. Give details that might turn red (a thermometer column, a flag, a light) black or mustard on purpose.
+
+## Content guards (each from a defect seen in testing)
+| Defect | Guard |
+|---|---|
+| A second, smaller copy of a figure appeared in a close-up | Image: "exactly one [man], the only person in the picture". Video: "he stays the only person; no copy of him appears". |
+| "Paper bricks tile in row by row" walled the tunnels shut | State the direction of change and what stays: "their openings stay open and dark, and nothing fills or blocks them". |
+| Modern cars in an 1858 street | "no cars, no modern vehicles, no modern signs" in period scenes. |
+| A red disc turned into a starburst | Motion lock in every video prompt; keep actions to sliding, dropping, folding, stamping; say the object "stays a round paper disc". |
+| A thermometer grew a red column (second red) | Give the detail a colour on purpose: "an ink-black column". |
+| A clip barely moved | Give each shot one clear paper action. |
+
+## Video prompt: one paragraph
+1. "Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is."
+2. First shot: camera (static wide, close-up, overhead, restrained push or pan) + one simple paper action.
+3. "Hard cut to a (shot type) of…" for each next shot; two shots under 6 s, three for 6–10 s; each continues from the last state.
+4. Motion lock: "Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears."
+5. "The clip ends on (the resolved arrangement)."
+6. "Hand-cut paper collage style throughout. No dialogue, no voices."
+
+No timestamps, "Shot 1" labels, seconds, bullets or footers: the app rewrites every image-to-video prompt and timing text has no visible effect. In a two-beat A/B on the same images, this form matched the old timed form and showed one action the old one missed. No beat numbers, titles, IDs, file names or URLs in prompts.
+
+## Example (beat 7 of the tested production)
+Image: "A halftone cutout Victorian doctor in a top hat holds a handkerchief to his nose, a dark torn-paper cloud of foul air swirling around him, and below a row of small paper grave markers on tan ground, a rubber-stamped box reading "CHOLERA", generous negative space. The CHOLERA stamp is the hot red accent." + style + palette + closer with `no text beyond "CHOLERA"`.
+
+Video (8 s): "Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the dark paper cloud slides around the doctor in stepped stop-motion. Hard cut to a close-up of the doctor raising his handkerchief in two small paper movements. Hard cut to a medium shot tilting down to the grave markers as the red CHOLERA stamp thumps down beside them. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the doctor in the cloud above the row of grave markers, the stamp settled. Hand-cut paper collage style throughout. No dialogue, no voices."
+
+The full production is in `../../../examples/the-great-stink-1858.md`.
