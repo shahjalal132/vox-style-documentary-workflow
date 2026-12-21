@@ -22,7 +22,7 @@ Open the repo in a session with browser control and say: `Follow PLAYBOOK.md and
 Claude in Chrome, or the Claude desktop app's built-in browser. `CLAUDE.md` loads in Claude Code.
 
 ### Compact version
-When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 8,500 characters) into the chat, or attach it to a Project next to `PLAYBOOK.md`.
+When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 9,300 characters) into the chat, or attach it to a Project next to `PLAYBOOK.md`.
 
 ## Symptom → fix
 
@@ -54,6 +54,7 @@ When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 8,500 characters) i
 | The image doesn't look like paper collage (glossy, 3D, cartoon) | Image Type must be **Other** with Creative mode on and the image enhancer off; the prompt keeps all four parts (scene, style, palette, closer). Regenerate once. |
 | Two red objects, or the red is on the wrong thing | Name the one red object in the scene and give other details black or mustard on purpose. Regenerate once. |
 | A label, date or stamp is already on frame 0 and then reappears | Opening-frame contradiction. Either regenerate the opening image with empty tan paper where the label will land (no text yet) and press it in during the video, or keep the labeled image and remove arrival verbs (`slides in`, `drops`, `thumps down`, `appears`). |
+| Something random turned red on a reveal beat | When the revealed label is the red accent, the image needs the reveal palette ("nothing in this image is red") and the video calls the label the only red. Regenerate the image once. |
 | A label is garbled | Keep labels to one to three words in capitals on a paper carrier; regenerate once. If the video model garbles text during a reveal, switch that beat to a static-label image with no arrival verbs. |
 | A modern car or sign in a historical scene | Add "no cars, no modern vehicles, no modern signs" and regenerate once. |
 | A second copy of a person appears in a clip | Write "exactly one man, the only person in the picture" in the image and "he stays the only person; no copy of him appears" in the video prompt, then regenerate that clip once. |

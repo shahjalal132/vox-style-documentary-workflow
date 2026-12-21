@@ -64,6 +64,7 @@ Report only what you actually saw on screen: never write a duration, clip count 
 | Wrong video prompt left from the previous beat | Replace the whole prompt before submitting. |
 | Image shows two red objects, a duplicate person or a modern car in a period scene | Regenerate once with the content guard (3d). If it persists but is minor, keep it with a note. |
 | A label, date or stamp is already on frame 0 and then reappears | Opening-frame contradiction. Either regenerate the opening image with **empty tan paper** where the label will appear (no text yet) and press it in during the video, **or** keep the labeled image and remove arrival verbs (`slides in`, `drops`, `thumps down`, `appears`) from the video prompt. |
+| Something random turned red on a reveal beat | Use the reveal palette (3a: "nothing in this image is red") and name the revealed label as the only red in the video prompt. Regenerate the image once. |
 | Label garbled | Shorten it to one to three words in capitals on a paper carrier and regenerate once; if the video model garbles text during a reveal, switch that beat to a static-label image with no arrival verbs. |
 | A clip morphs a shape, fills an opening or adds a figure | Regenerate once with the motion lock and the guard that applies (3d). Then keep the better take. |
 | Clip failed or won't render | Regenerate that clip once. If it fails again, reuse the beat's image in a simpler two-shot prompt once more, then mark it blocked and continue. |
@@ -86,4 +87,4 @@ Report only what you actually saw on screen: never write a duration, clip count 
 
 If a step is impossible after a reasonable fix attempt, state the exact limit in one line, deliver everything else, and add the resume block. Your goal is a finished, saved and exported collage documentary whose pictures change with the narration and end exactly where it ends. Plans, audits and reports are not the goal.
 
-END OF PLAYBOOK — VOX Style Video Workflow — v4.0.0-rc2 — Sections 0–9 complete.
+END OF PLAYBOOK — VOX Style Video Workflow — v4.0.0-rc3 — Sections 0–9 complete.

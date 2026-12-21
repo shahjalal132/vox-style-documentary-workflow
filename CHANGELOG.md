@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.0.0-rc3 (2026-12-21): consistent reveal rule
+
+Fixes contradictions an agent copying the rc2 text word for word would hit. Not re-tested on the app.
+- **Motion lock on reveal beats:** the lock said "no new text appears" with no exception, forbidding the label being revealed. Reveal beats now end it with `no other text appears beyond "[LABEL]".` (PLAYBOOK 6d).
+- **Red accent on reveal beats:** the reveal example had no red object while the palette law demanded exactly one. The revealed label can now be the red accent, with a reveal palette for the image ("nothing in this image is red") and the video naming the label as the only red; if the image already has a red object, the revealed label is ink black (3a, 3c, Section 9).
+- **Opening anchor kept:** reveal beats had lost "keep every paper cutout and colour exactly as it is"; only "label" is dropped now (6d).
+- **Which form to use:** reveal one short word; labels with digits, symbols, currency or several words stay static in the image, because drawn labels came out exact in testing and clip-written text is not yet proven (3b).
+- **Example rewritten to rc3:** the Great Stink example used the rc1 pattern (stamps "landing" while already in the image, an arrow unrolling that was already drawn, days crossed out that were already crossed). Every video prompt now only moves what is in frame 0; beat 7 is a reveal; content guards added to beats 1, 4, 9, 10 and 11. Not re-rendered.
+- README no longer lists manual beat cutting as unverified (done in the Molasses Flood run); `tools/` added to the GITHUB_UPLOAD tree; SKILL label wording matches the playbook (one label per image).
+
 ## 4.0.0-rc2 (2026-12-21): empty-start rule for animated reveals
 
 - **What changed and why:** Added the **empty-start rule** (PLAYBOOK 3a, 3b, 6b, 6d, worked example, Section 9; synced to loaders, compact, skill, reference and troubleshooting). During QA of the 3-minute dev-server run (**The Great Molasses Flood**, Boston 1919, 200.28 s, 32 beats, 2026-12-21), frames showed dates/labels/pins already visible on frame 0 (`JAN 15, 1919`, `NORTH END`, `2.3M GALLONS`, `MUNITIONS`) while the video prompt used arrival verbs (`slides in`, `drops down`, `thumps down`), causing awkward re-appearances or static zooms. Opening images for reveal beats now leave **empty tan craft paper** where the revealed label/stamp/pin will land (`no text.`), and the video presses it in; static-label beats keep exact text in frame 0 and drop all arrival verbs.

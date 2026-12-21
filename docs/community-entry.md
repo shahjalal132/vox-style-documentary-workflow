@@ -2,7 +2,7 @@
 
 **Slug:** `vox-style-video-workflow`
 **Creator:** @videoexpress
-**Version:** 4.0.0-rc2 · 2026-12-21 (release candidate; tested on a pre-release server)
+**Version:** 4.0.0-rc3 · 2026-12-21 (release candidate; tested on a pre-release server)
 **Tools:** VideoExpress 4.0 · CloneVoice · ChatGPT (desktop app built-in browser, or cloud browser) · Codex with browser control · Claude (Claude in Chrome / desktop app built-in browser)
 **Tags:** VOX style, explainer, documentary, paper collage, stop motion, narration, true stories, 16:9, 9:16, AI video, browser automation
 **Thumbnail:** `assets/thumbnail/thumbnail-1200x630.png` (to be added)

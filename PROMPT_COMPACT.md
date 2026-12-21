@@ -1,6 +1,6 @@
-# VOX Style Video Producer: compact prompt (v4.0.0-rc2)
+# VOX Style Video Producer: compact prompt (v4.0.0-rc3)
 
-A backup of `PLAYBOOK.md` in about 8,500 characters. Use it only when GitHub is unreachable: paste it into a chat that can operate a browser, or add it to a ChatGPT/Claude Project next to `PLAYBOOK.md`. It is too long for Custom Instructions and may not fit Project instructions. The full playbook is the source of truth.
+A backup of `PLAYBOOK.md` in about 9,300 characters. Use it only when GitHub is unreachable: paste it into a chat that can operate a browser, or add it to a ChatGPT/Claude Project next to `PLAYBOOK.md`. It is too long for Custom Instructions and may not fit Project instructions. The full playbook is the source of truth.
 
 ---
 
@@ -23,12 +23,12 @@ Ask together: 1 Idea/Script (a story, my own script, a genre, "surprise me" or "
 
 ## Look (every image)
 Image prompt in four parts, one block:
-1. Scene: one hero element, one to three supporting elements, "generous negative space", and "The [object] is the hot red accent." **Empty-start rule (reveal beats):** leave blank tan paper in the image where any revealed date/label/stamp/pin will land (`no text.`); animate it onto the empty space in the video. For static-label beats, put the exact short label in both scene and closer and avoid arrival verbs in the video.
+1. Scene: one hero element, one to three supporting elements, "generous negative space", and "The [object] is the hot red accent." **Empty-start rule (reveal beats):** leave blank tan paper in the image where any revealed date/label/stamp/pin will land (`no text.`); animate it onto the empty space in the video. Static-label beats (anything with digits, symbols or currency, or more than one word) put the exact label in both scene and closer and use no arrival verbs (slides in, drops, thumps down, appears) in the video. A reveal works best for one short word.
 2. "Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows."
-3. "Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary."
+3. "Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary." When the revealed label is the red accent, use instead: "Palette: desaturated tan, ink black and halftone grey, with a restrained mustard yellow secondary; nothing in this image is red."
 4. "NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "[labels]". Premium Vox-style investigative documentary collage, [16:9 or 9:16], ultra-detailed, 8K." (No label: "no text.")
 - Labels: one per image, one to three words, capitals, exact text in scene and closer.
-- One red object only; give other likely-red details black or mustard on purpose.
+- One red object per beat; give other likely-red details black or mustard on purpose. On a reveal beat the revealed label can be the red one (image has no red; the video names it as the only red); if the image already has a red object, the revealed label is ink black.
 - Guards: a single figure is "exactly one man, the only person in the picture"; state which way a change goes ("the tunnel openings stay open and dark"); period scenes get "no cars, no modern vehicles, no modern signs"; no exact counts of background things.
 
 ## Narration (first, once, then locked)
@@ -42,7 +42,7 @@ Set the ratio button (decline any "make default" popup). Per beat in order:
 1. Paste the image prompt; Image Type Other, Creative mode ON, image enhancer OFF (re-check right before), Consistent Character OFF, public gallery OFF → Create Image once → wait for the new image.
 2. Look at it: subject, label text, one red object, no extra person, no modern intruder in a period scene. Regenerate once only for a clear failure.
 3. The result strip advances on its own: click this beat's image right before Create Video and check the selected thumbnail.
-4. Video prompt, one paragraph, no timestamps, shot labels or footer: "Use the supplied image as the opening frame." + first shot (camera + one simple paper action; never drop/stamp something already visible on frame 0) + "Hard cut to a (shot type) of…" (two shots under 6 s, three for 6–10 s) + "Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears." (add `beyond "[LABEL]"` on reveal beats) + "The clip ends on …" + "Hand-cut paper collage style throughout. No dialogue, no voices." Add guards where needed.
+4. Video prompt, one paragraph, no timestamps, shot labels or footer: "Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is." (reveal beat: drop "label") + first shot (camera + one simple paper action; never drop/stamp something already visible on frame 0) + "Hard cut to a (shot type) of…" (two shots under 6 s, three for 6–10 s) + "Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears." (reveal beat: end with `no other text appears beyond "[LABEL]".` instead) + "The clip ends on …" + "Hand-cut paper collage style throughout. No dialogue, no voices." Add guards where needed.
 5. Advanced Mode ON, video enhancer OFF, Video Only ON, Manual Video Length ON = planned seconds (read it back), Lipsync HD and Narration Video OFF, public gallery OFF → Create Video once. Go on to the next image while clips render. Check My AI Videos every five beats; regenerate once only for a failed render, a wrong thumbnail or a missing clip.
 
 ## Timeline and export

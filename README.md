@@ -1,10 +1,10 @@
-# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc2)
+# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc3)
 
 **Give a story idea (or your own script) and get back a short explainer documentary in a hand-cut paper-collage look: torn paper, halftone cutouts, masking tape, rubber stamps and one hot red accent, animated in small stop-motion steps, with Tyler Brooks narration, exported as a finished video.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It writes the script, makes the narration with the CloneVoice integration, splits the story into beats, makes one collage image and one silent animated clip per beat, assembles the timeline, cuts every beat to the narration and exports. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc2, 2026-12-21).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Great Stink`, London 1858, 64.2 s, 11 beats; `The Great Molasses Flood`, Boston 1919, 200.28 s, 32 beats — **rc2** adds the empty-start reveal rule after QA showed labels already visible on frame 0). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
+> **Status: release candidate (v4.0.0-rc3, 2026-12-21).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Great Stink`, London 1858, 64.2 s, 11 beats; `The Great Molasses Flood`, Boston 1919, 200.28 s, 32 beats — **rc2** added the empty-start reveal rule after QA showed labels already visible on frame 0; **rc3** makes the reveal rule consistent and keeps labels with digits or symbols in the image). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
 
 **Community page:** VOX Style Video Workflow (see [docs/community-entry.md](docs/community-entry.md))
 
@@ -53,7 +53,7 @@ Routine creative and production steps need no approval from you. The agent comes
 | [PLAYBOOK.md](PLAYBOOK.md) | **The full instructions** the AI reads from GitHub (or from a Project source). Its last line is the END OF PLAYBOOK marker. Edit this to update every user at once |
 | `playbook/` part files | The same playbook in four parts, for when the full page comes back cut off: [part 1](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-1-rules-intake-plan.md) (Sections 0–2), [part 2](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-2-look-and-narration.md) (3–4), [part 3](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-3-timing-images-clips.md) (5–6), [part 4](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-4-edit-deliver-troubleshoot.md) (7–9) |
 | [CHATGPT_SETUP.md](CHATGPT_SETUP.md) | **ChatGPT:** the four routes (desktop built-in browser, cloud browser, Project, Codex), the Full access setting, the Project loader and where each prompt goes |
-| [PROMPT_COMPACT.md](PROMPT_COMPACT.md) | About 8,500 characters: a backup reference file next to PLAYBOOK.md in a Project, or a paste when GitHub is unreachable. Too long for Custom Instructions |
+| [PROMPT_COMPACT.md](PROMPT_COMPACT.md) | About 9,300 characters: a backup reference file next to PLAYBOOK.md in a Project, or a paste when GitHub is unreachable. Too long for Custom Instructions |
 | [examples/the-great-stink-1858.md](examples/the-great-stink-1858.md) | A complete production, every prompt written out: "The Great Stink", Landscape, 1 minute, 11 beats |
 | [skills/vox-style-video-workflow/](skills/vox-style-video-workflow/) | Agent Skill version with the VideoExpress UI map, the collage look and prompt guide, and the narration/timing/timeline guide |
 | [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Auto-loaded by Codex / Claude Code: read the instructions, run nothing, do the work in the browser |
@@ -71,4 +71,4 @@ Add [PLAYBOOK.md](PLAYBOOK.md) as a Project file (source) and put the short load
 - Pictures change with the narration at sentence and comma breaks. The break times are estimated from the script and adjusted to pauses visible on the timeline, so a cut can land a fraction of a second early; it is never meant to land late.
 - Short labels (a date, a number, one word) come out readable; a longer label can be slightly garbled. Paper animation can still drift a little (a shape that changes, a small extra figure); the prompts guard against the failures seen in testing, but review the result before you publish.
 - Exports stay in **My Videos** for up to 50 days. Nothing is ever shared to the public gallery.
-- **Live checks.** The app steps, the look and the prompt form were checked in a full run on the VideoExpress **dev** server on 2026-12-21. Not yet verified: the production server, Vertical 9:16 end to end, films longer than 1 minute, and the beat-cut procedure done fully by hand (the test placed its cuts on the timeline programmatically). See [CHANGELOG.md](CHANGELOG.md).
+- **Live checks.** The app steps, the look and the prompt form were checked in a full run on the VideoExpress **dev** server on 2026-12-21. A second dev run (The Great Molasses Flood, 3 minutes, 32 beats) made every beat cut by hand on the timeline. Not yet verified: the production server, Vertical 9:16 end to end, and the rc2/rc3 label-reveal rules on fresh generations. See [CHANGELOG.md](CHANGELOG.md).

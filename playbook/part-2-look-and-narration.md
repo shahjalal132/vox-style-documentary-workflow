@@ -14,6 +14,8 @@ Write every image prompt in this order:
    > Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows.
 3. **Palette law** (copy it):
    > Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary.
+
+   On a reveal beat whose revealed label is the red accent (3c), use this version instead, so the model does not paint some other object red: `Palette: desaturated tan, ink black and halftone grey, with a restrained mustard yellow secondary; nothing in this image is red.`
 4. **Closer** (copy it, then fill the two slots):
    > NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "[the exact labels in this scene]". Premium Vox-style investigative documentary collage, [16:9 or 9:16], ultra-detailed, 8K.
 
@@ -21,13 +23,14 @@ Write every image prompt in this order:
 
 ### 3b. Labels
 
-A label is welcome when a date, name, number or verdict carries the beat ("JUNE 1858", "£3,000,000", "82 MILES", "CHOLERA"). Keep it to one label per image, one to three words, in capitals, on a paper carrier.
-- **Reveal beat (default):** leave the label's spot **empty tan craft paper** in the image prompt (`no text.` in the closer) and press/stamp/drop the exact label text in the video prompt.
+A label is welcome when a date, name, number or verdict carries the beat ("JUNE 1858", "£3,000,000", "82 MILES", "CHOLERA"). Keep it to one label per image, one to three words, in capitals, on a paper carrier. Choose one of two forms per beat:
+- **Which form:** use a reveal for a short word ("CHOLERA", "THAW"). Use a static label for anything with digits, symbols or currency ("JUNE 1858", "£3,000,000", "40°F") and for labels of more than one word: text drawn into the image came out exact in testing, while text the clip has to write itself is not yet proven.
+- **Reveal beat:** leave the label's spot **empty tan craft paper** in the image prompt (`no text.` in the closer) and press/stamp/drop the exact label text in the video prompt.
 - **Static-label beat (when exact spelling in frame 0 matters most):** include the exact label text in both the scene and the closer, and do **not** use arrival verbs (`slides in`, `drops`, `thumps down`, `appears`) in the video prompt — use only camera pan, gentle push-in or subtle paper movement on what is already there.
 
 ### 3c. One red accent
 
-Exactly one object is hot red in each image, and it is named in the scene. Give every other detail that might turn red a black or mustard colour on purpose (for example "a thermometer with an ink-black column"), or the image may grow a second red.
+Exactly one object is hot red in each beat, and it is named. Usually it is in the image: "The [object] is the hot red accent." On a reveal beat the revealed label can be the red accent instead: then the image has **no red at all** (use the reveal palette in 3a), and the video prompt names the label as the only red ("a hot red stamp reading \"CHOLERA\""). If the image already has a red object, the revealed label is ink black. Give every other detail that might turn red a black or mustard colour on purpose (for example "a thermometer with an ink-black column"), or the image may grow a second red.
 
 ### 3d. Content guards (from real defects)
 

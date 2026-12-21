@@ -1,10 +1,11 @@
 # Example: The Great Stink, London 1858 (Landscape 16:9, 1 minute, 11 beats)
 
-A complete production built to `PLAYBOOK.md` v4.0.0-rc1. Every prompt is written out in full.
+A complete production built to `PLAYBOOK.md` v4.0.0-rc3. Every prompt is written out in full. It shows all three kinds of beat: **static label** (the label is drawn into the image and the clip only moves what is already there), **reveal** (the image leaves empty tan paper and the clip presses the label in) and **no label**.
 
-> **Made with v4.0.0-rc1.** Uses the earlier finished-frame image rule (labels/stamps already visible on frame 0). In **v4.0.0-rc2**, reveal beats leave empty tan craft paper in the opening image and press the label/stamp in during the video.
-
-**Status.** This story was produced end to end on the VideoExpress **dev** server on 2026-12-21: narration 64.2 s, 11 images and 11 clips, export 1920×1080, 64.25 s. The images used the prompts below. The test clips used the previous timed prompt format; the video prompts below are the same actions in the new one-paragraph form (beats 3 and 7 were also rendered in this form, with the same or better results). Beats 4, 10 and 11 were changed after the test to fix defects seen in it (a morphing disc, tunnels bricked shut, a duplicate figure, a modern car); those changes have not been re-rendered yet.
+**Status.** This story was produced end to end on the VideoExpress **dev** server on 2026-12-21 with v4.0.0-rc1 prompts: narration 64.2 s, 11 images and 11 clips, export 1920×1080, 64.25 s. The prompts below are the rc3 versions and have **not been re-rendered** yet. What changed since that run:
+- Video prompts no longer make anything "arrive" that is already in the opening image (rc2 rule): the old prompts dropped the sun, slid the houses in, crossed out days already crossed out and unrolled an arrow already there.
+- Beat 7 is a reveal: the CHOLERA stamp is pressed into empty paper and is the only red.
+- Content guards for the defects seen in the run: a thermometer that turned red (beat 1), a red disc that became a starburst (beat 4), tunnels walled shut and modern cars (beat 10), a duplicate worker (beat 11).
 
 ## Intake
 
@@ -27,21 +28,23 @@ Import Media Text to Speech → Text to Speech Integration → CloneVoice.ai →
 
 Pace weight = words + 3 per sentence end + 1.5 per comma, colon, semicolon or dash. W = 196. Estimated start = A × earlier weights ÷ W. Clip length = estimated length + 1 s, rounded up, 3–10 s. The last column is where the words really start (measured after the test, for comparison only; the agent does not have it).
 
-| Beat | Title | Cue | Weight | Est. start–end (s) | Clip (s) | Real start (s) |
-|---|---|---|---|---|---|---|
-| 1 | A Summer Without Air | London, June 1858. The summer is the hottest anyone can remember, | 17 | 0.0–5.6 | 7 | 0.00 |
-| 2 | The River Stops | and the River Thames has stopped behaving like a river. | 13 | 5.6–9.8 | 6 | 6.96 |
-| 3 | Two Million Drains | For decades, more than two million people have flushed their waste straight into it. | 18.5 | 9.8–15.9 | 8 | 10.40 |
-| 4 | Simmering Soup | Now the heat turns it into a brown, simmering soup, | 13 | 15.9–20.1 | 6 | 17.40 |
-| 5 | The Smell Reaches Westminster | and the smell drifts into the new Houses of Parliament on its bank. | 16 | 20.1–25.4 | 7 | 21.20 |
-| 6 | Soaked Curtains | Members soak the curtains in chloride of lime. It does not help. | 18 | 25.4–31.3 | 7 | 25.85 |
-| 7 | Foul Air | Doctors still believe disease travels through foul air, and the city has already buried thousands to cholera. | 21.5 | 31.3–38.3 | 9 | 30.40 |
-| 8 | Choking in the Chamber | So the lawmakers, choking in their own chamber, finally act. | 16 | 38.3–43.6 | 7 | 37.90 |
-| 9 | Eighteen Days | In just eighteen days they pass a bill and hand three million pounds to one engineer, Joseph Bazalgette. | 22.5 | 43.6–50.9 | 9 | 42.90 |
-| 10 | Eighty-Two Miles | His plan: eighty-two miles of brick sewers to carry the filth east, away from the city, | 20.5 | 50.9–57.6 | 8 | 50.95 |
-| 11 | Still Flowing | built wider than anyone thought necessary. And London still flushes into his tunnels today. | 20 | 57.6–64.2 | 8 | 57.65 |
+| Beat | Title | Cue | Weight | Est. start–end (s) | Clip (s) | Label form | Real start (s) |
+|---|---|---|---|---|---|---|---|
+| 1 | A Summer Without Air | London, June 1858. The summer is the hottest anyone can remember, | 17 | 0.0–5.6 | 7 | static label (JUNE 1858) | 0.00 |
+| 2 | The River Stops | and the River Thames has stopped behaving like a river. | 13 | 5.6–9.8 | 6 | no label | 6.96 |
+| 3 | Two Million Drains | For decades, more than two million people have flushed their waste straight into it. | 18.5 | 9.8–15.9 | 8 | no label | 10.40 |
+| 4 | Simmering Soup | Now the heat turns it into a brown, simmering soup, | 13 | 15.9–20.1 | 6 | no label | 17.40 |
+| 5 | The Smell Reaches Westminster | and the smell drifts into the new Houses of Parliament on its bank. | 16 | 20.1–25.4 | 7 | no label | 21.20 |
+| 6 | Soaked Curtains | Members soak the curtains in chloride of lime. It does not help. | 18 | 25.4–31.3 | 7 | static label (CHLORIDE OF LIME) | 25.85 |
+| 7 | Foul Air | Doctors still believe disease travels through foul air, and the city has already buried thousands to cholera. | 21.5 | 31.3–38.3 | 9 | reveal (CHOLERA) | 30.40 |
+| 8 | Choking in the Chamber | So the lawmakers, choking in their own chamber, finally act. | 16 | 38.3–43.6 | 7 | no label | 37.90 |
+| 9 | Eighteen Days | In just eighteen days they pass a bill and hand three million pounds to one engineer, Joseph Bazalgette. | 22.5 | 43.6–50.9 | 9 | static label (£3,000,000) | 42.90 |
+| 10 | Eighty-Two Miles | His plan: eighty-two miles of brick sewers to carry the filth east, away from the city, | 20.5 | 50.9–57.6 | 8 | static label (82 MILES) | 50.95 |
+| 11 | Still Flowing | built wider than anyone thought necessary. And London still flushes into his tunnels today. | 20 | 57.6–64.2 | 8 | no label | 57.65 |
 
 The estimate is within about 1.5 s of the real starts. On the timeline each cut moves to the nearest visible pause (PLAYBOOK 7b), which in this script is the sentence or comma break that ends each beat.
+
+Label forms follow PLAYBOOK 3b: JUNE 1858, £3,000,000 and 82 MILES have digits or symbols and CHLORIDE OF LIME has several words, so they stay in the image; CHOLERA is one short word and is revealed.
 
 ## Settings
 
@@ -52,23 +55,23 @@ The estimate is within about 1.5 s of the real starts. On the timeline each cut 
 
 ### Beat 1: A Summer Without Air
 
-Cue: "London, June 1858. The summer is the hottest anyone can remember," · Label: JUNE 1858 · Clip: 7 s (3 shots)
+Cue: "London, June 1858. The summer is the hottest anyone can remember," · Label: JUNE 1858 (static label) · Clip: 7 s (3 shots)
 
 Image Prompt:
 
 ```text
-A torn halftone cutout map of London along a curling brown river fills the frame, a blazing paper sun disc pinned above it with masking tape, a rubber-stamped date box reading "JUNE 1858", a small cut-out thermometer clipped at the edge, generous tan negative space. The paper sun disc is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "JUNE 1858". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
+A torn halftone cutout map of London along a curling brown river fills the frame, a blazing paper sun disc pinned above it with masking tape, a rubber-stamped date box reading "JUNE 1858", a small cut-out thermometer with an ink-black column clipped at the edge, generous tan negative space. The paper sun disc is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "JUNE 1858". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
 ```
 
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot of the map: the red paper sun disc slides down into place with a stop-motion jolt. Hard cut to a close-up of the JUNE 1858 stamp box as the stamp lands with a small paper bounce. Hard cut to a slow restrained push toward the thermometer cutout as its ink-black column rises in stepped paper strips. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the sun pinned over the map, the date stamp settled and the thermometer column high. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot of the map: the red paper sun disc wobbles once on its masking tape as heat lines tremble around it. Hard cut to a close-up of the JUNE 1858 stamp box as the paper map edge beside it curls slightly in the heat. Hard cut to a slow restrained push toward the thermometer as its ink-black column climbs in stepped paper strips. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the sun pinned over the map, the date box unchanged and the thermometer column high. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 2: The River Stops
 
-Cue: "and the River Thames has stopped behaving like a river." · Label: none · Clip: 6 s (2 shots)
+Cue: "and the River Thames has stopped behaving like a river." · Label: none (no label) · Clip: 6 s (2 shots)
 
 Image Prompt:
 
@@ -79,12 +82,12 @@ A long torn strip of brown paper river crosses the frame, thick and still, with 
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the paper river strip settles flat and the rowing boat tilts once and stops dead. Hard cut to a close-up of the stuck boat as the red flag droops in a single stop-motion fold. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the boat stuck on the motionless river, its flag drooped. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the paper river strip lies flat and still while the rowing boat tilts once and stops dead. Hard cut to a close-up of the stuck boat as the red flag droops in a single stop-motion fold. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the boat stuck on the motionless river, its flag drooped. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 3: Two Million Drains
 
-Cue: "For decades, more than two million people have flushed their waste straight into it." · Label: none · Clip: 8 s (3 shots)
+Cue: "For decades, more than two million people have flushed their waste straight into it." · Label: none (no label) · Clip: 8 s (3 shots)
 
 Image Prompt:
 
@@ -95,12 +98,12 @@ Rows of tiny halftone cutout terraced houses line the top of the frame, each wit
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the rows of paper houses slide down from the top in stepped stop-motion. Hard cut to a close-up of the pipes as the black paper pipes drop one by one toward the river. Hard cut to an overhead shot of the river as ink-black streams unroll from the pipe mouths into the brown water, the red pipe last. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the houses, pipes and spilling streams all joined to the river. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: dark ink streams creep a step further out of the pipe mouths toward the river. Hard cut to a close-up of the pipes as ink drips fall from them in stepped stop-motion, the red pipe mouth among them. Hard cut to an overhead shot of the river as the ink streams spread into the brown water in small paper steps. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the houses and pipes unchanged and the ink spread through the river. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
-### Beat 4: Simmering Soup *(changed after the test)*
+### Beat 4: Simmering Soup
 
-Cue: "Now the heat turns it into a brown, simmering soup," · Label: none · Clip: 6 s (2 shots)
+Cue: "Now the heat turns it into a brown, simmering soup," · Label: none (no label) · Clip: 6 s (2 shots)
 
 Image Prompt:
 
@@ -111,12 +114,12 @@ Close view of the brown paper river surface, torn halftone bubbles in tan and mu
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static close-up: round paper bubbles push up through the brown paper surface in stepped stop-motion. Hard cut to a slow restrained tilt up along the heat-haze ribbon as it curls, while the red bubble stays a round paper disc and lifts slightly. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the bubbles risen and the haze ribbon curling over the river. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static close-up: the paper bubbles rise a little higher from the brown surface in stepped stop-motion, and the red bubble stays a round paper disc as it lifts. Hard cut to a slow restrained tilt up along the heat-haze ribbon as it curls in two small paper movements. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the bubbles risen and the haze ribbon curling over the river. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 5: The Smell Reaches Westminster
 
-Cue: "and the smell drifts into the new Houses of Parliament on its bank." · Label: none · Clip: 7 s (2 shots)
+Cue: "and the smell drifts into the new Houses of Parliament on its bank." · Label: none (no label) · Clip: 7 s (2 shots)
 
 Image Prompt:
 
@@ -127,12 +130,12 @@ A halftone cutout of the Gothic Houses of Parliament with its clock tower stands
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the mustard smell ribbon unrolls from the river toward the building in stop-motion steps. Hard cut to a close-up of the windows as the ribbon slides between them and the red window flickers once. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the smell ribbon threaded into the building's windows. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the mustard smell ribbon ripples and stretches from the river toward the building in stop-motion steps. Hard cut to a close-up of the windows as the ribbon's tip slides between them and the red window flickers once. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the smell ribbon threaded into the building's windows. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 6: Soaked Curtains
 
-Cue: "Members soak the curtains in chloride of lime. It does not help." · Label: CHLORIDE OF LIME · Clip: 7 s (2 shots)
+Cue: "Members soak the curtains in chloride of lime. It does not help." · Label: CHLORIDE OF LIME (static label) · Clip: 7 s (2 shots)
 
 Image Prompt:
 
@@ -143,28 +146,28 @@ A tall cut-out Victorian window with heavy paper curtains dripping with pale hal
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static medium shot: the paper curtains drop into place and pale paper drips fall in stepped stop-motion. Hard cut to a close-up of the CHLORIDE OF LIME canister as the mustard smell ribbon slips past the curtains anyway. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the curtains dripping and the smell ribbon through the gap. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static medium shot: the paper curtains sway once and pale paper drips fall from their hems in stepped stop-motion. Hard cut to a restrained push toward the CHLORIDE OF LIME canister on the sill as a thin mustard smell ribbon slips in through the gap between the curtains anyway. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the dripping curtains, the canister unchanged and the smell ribbon through the gap. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 7: Foul Air
 
-Cue: "Doctors still believe disease travels through foul air, and the city has already buried thousands to cholera." · Label: CHOLERA · Clip: 9 s (3 shots)
+Cue: "Doctors still believe disease travels through foul air, and the city has already buried thousands to cholera." · Label: CHOLERA (reveal) · Clip: 9 s (3 shots)
 
 Image Prompt:
 
 ```text
-A halftone cutout Victorian doctor in a top hat holds a handkerchief to his nose, a dark torn-paper cloud of foul air swirling around him, and below a row of small paper grave markers on tan ground, a rubber-stamped box reading "CHOLERA", generous negative space. The CHOLERA stamp is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "CHOLERA". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
+A halftone cutout Victorian doctor in a top hat holds a handkerchief to his nose, a dark torn-paper cloud of foul air swirling around him, and below a row of small paper grave markers on tan ground, with an empty blank tan craft-paper space on the right waiting for a stamp, generous negative space. The handkerchief and cloud are ink black and grey. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with a restrained mustard yellow secondary; nothing in this image is red. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text. Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
 ```
 
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the dark paper cloud slides around the doctor in stepped stop-motion. Hard cut to a close-up of the doctor raising his handkerchief in two small paper movements. Hard cut to a medium shot tilting down to the grave markers as the red CHOLERA stamp thumps down beside them. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the doctor in the cloud above the row of grave markers, the stamp settled. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout and colour exactly as it is. A static wide shot: the dark paper cloud drifts slowly around the doctor in stepped stop-motion while the blank tan space on the right remains empty. Hard cut to a close-up of the doctor raising his handkerchief in two small paper movements. Hard cut to a medium shot tilting down to the blank tan space beside the grave markers as a hot red rubber stamp reading "CHOLERA" thumps down cleanly into the empty space; the stamp is the only red in the picture. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no other text appears beyond "CHOLERA". The clip ends on the doctor in the cloud above the row of grave markers with the red CHOLERA stamp settled. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 8: Choking in the Chamber
 
-Cue: "So the lawmakers, choking in their own chamber, finally act." · Label: none · Clip: 7 s (2 shots)
+Cue: "So the lawmakers, choking in their own chamber, finally act." · Label: none (no label) · Clip: 7 s (2 shots)
 
 Image Prompt:
 
@@ -175,28 +178,28 @@ A halftone cutout of Victorian lawmakers in a wood-panelled chamber, several cov
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the smell ribbon curls between the benches and the lawmakers flinch in small paper jolts. Hard cut to a close-up of the red gavel as it rises and slams down with a stop-motion bounce. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the gavel down and the lawmakers turned toward it. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the smell ribbon curls between the benches and the lawmakers flinch in small paper jolts. Hard cut to a close-up of the raised red gavel as it swings down and strikes with a stop-motion bounce. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the gavel down and the lawmakers turned toward it. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ### Beat 9: Eighteen Days
 
-Cue: "In just eighteen days they pass a bill and hand three million pounds to one engineer, Joseph Bazalgette." · Label: £3,000,000 · Clip: 9 s (3 shots)
+Cue: "In just eighteen days they pass a bill and hand three million pounds to one engineer, Joseph Bazalgette." · Label: £3,000,000 (static label) · Clip: 9 s (3 shots)
 
 Image Prompt:
 
 ```text
-A torn paper calendar strip of eighteen days with each day crossed out in ink, a rolled parliamentary bill tied with ribbon, a stack of halftone banknotes stamped "£3,000,000", and a halftone cutout portrait of a Victorian engineer with a large dark moustache and frock coat, generous negative space. The bill's ribbon is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "£3,000,000". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
+A torn paper calendar strip of eighteen days with each day crossed out in ink, a rolled parliamentary bill tied with ribbon, a stack of halftone banknotes stamped "£3,000,000", and a halftone cutout portrait of exactly one Victorian engineer, the only person in the picture, with a large dark moustache and frock coat, generous negative space. The bill's ribbon is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "£3,000,000". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
 ```
 
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the calendar days are crossed out one by one in stepped stop-motion. Hard cut to a close-up as the rolled bill with its red ribbon slides across to the banknote stack. Hard cut to a medium shot of the engineer's portrait as the stack slides up to him and settles. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the bill and the money resting before the engineer's portrait. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A slow restrained pan along the calendar strip and its crossed-out days. Hard cut to a close-up as the rolled bill with its red ribbon slides across to the £3,000,000 banknote stack and stops against it. Hard cut to a medium shot of the engineer's portrait as the bill and the stack sit before it; he stays the only person and no copy of him appears. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the bill and the money resting before the engineer's portrait. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
-### Beat 10: Eighty-Two Miles *(changed after the test)*
+### Beat 10: Eighty-Two Miles
 
-Cue: "His plan: eighty-two miles of brick sewers to carry the filth east, away from the city," · Label: 82 MILES · Clip: 8 s (3 shots)
+Cue: "His plan: eighty-two miles of brick sewers to carry the filth east, away from the city," · Label: 82 MILES (static label) · Clip: 8 s (3 shots)
 
 Image Prompt:
 
@@ -207,12 +210,12 @@ A blueprint-style tan paper cross-section of large oval brick sewer tunnels runn
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the oval tunnel cross-sections slide in beneath the street in stepped stop-motion; their openings stay open and dark, and nothing fills or blocks them. Hard cut to a close-up of one tunnel's curved brick wall as a ring of paper bricks outlines its open mouth. Hard cut to a restrained pan east following the red arrow as it unrolls along the open tunnels. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the full tunnel plan with every tunnel open and the red arrow pointing east. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot of the plan: the street layer lifts a little in one paper step to show the tunnels beneath; their openings stay open and dark, and nothing fills or blocks them. Hard cut to a close-up of one open tunnel mouth and its curved brick wall. Hard cut to a restrained pan east following the red arrow to the 82 MILES label as the arrow tip nudges forward one small step. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the full tunnel plan with every tunnel open and the red arrow pointing east at the label. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
-### Beat 11: Still Flowing *(changed after the test)*
+### Beat 11: Still Flowing
 
-Cue: "built wider than anyone thought necessary. And London still flushes into his tunnels today." · Label: none · Clip: 8 s (3 shots)
+Cue: "built wider than anyone thought necessary. And London still flushes into his tunnels today." · Label: none (no label) · Clip: 8 s (3 shots)
 
 Image Prompt:
 
@@ -223,7 +226,7 @@ A huge oval brick sewer tunnel cutout seen head-on, exactly one tiny halftone Vi
 Video and Audio Prompt:
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot of the tunnel mouth: the paper brick rings widen outward in stop-motion steps. Hard cut to a medium shot of the one worker raising his red lantern; he stays the only person and no copy of him appears. Hard cut to a slow restrained tilt up to the modern skyline settling over the old street. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the old tunnel below, the modern skyline above and the single worker's lantern glowing. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot of the open tunnel mouth as faint paper shadows shift slowly across its brick rings. Hard cut to a medium shot of the one worker raising his red lantern; he stays the only person and no copy of him appears. Hard cut to a slow restrained tilt up to the modern skyline layered over the old street. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the old tunnel below, the modern skyline above and the single worker's lantern glowing. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 ## Assembly
@@ -234,8 +237,8 @@ Use the supplied image as the opening frame and keep every paper cutout, label a
 4. Last clip: playhead on the narration's right edge, Cut, Delete the excess. Save.
 5. Export Video → High / FullHD / mp4 → Create.
 
-## Results seen in the test (dev server)
+## Results seen in the rc1 run (dev server)
 
-- All five labels readable in the images and after animation; "CHLORIDE OF LIME" had a slightly garbled "of".
+- All five labels drawn into the images were readable and survived the animation; "CHLORIDE OF LIME" had a slightly garbled "of".
 - Collage look and palette held in all 11 images; multi-shot cuts rendered inside the clips.
-- Defects that led to the changes above: beat 4's red disc turned into a starburst, beat 10's tunnels were bricked shut and its street had modern cars, beat 11 grew a second smaller worker, beat 2 barely moved.
+- Defects that led to the changes above: beat 4's red disc turned into a starburst, beat 10's tunnels were bricked shut and its street had modern cars, beat 11 grew a second smaller worker, beat 2 barely moved, beat 1's thermometer turned red.

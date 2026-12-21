@@ -4,7 +4,7 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, look, prom
 
 | Pack | File | Ratio | Length | Beats | Labels |
 |---|---|---|---|---|---|
-| The Great Stink, London 1858 *(v4.0.0-rc1)* | [the-great-stink-1858.md](the-great-stink-1858.md) | Landscape 16:9 | 1 minute (64.2 s narration) | 11 | JUNE 1858, CHLORIDE OF LIME, CHOLERA, £3,000,000, 82 MILES |
+| The Great Stink, London 1858 *(v4.0.0-rc3 prompts; rendered with rc1)* | [the-great-stink-1858.md](the-great-stink-1858.md) | Landscape 16:9 | 1 minute (64.2 s narration) | 11 | JUNE 1858, CHLORIDE OF LIME, CHOLERA, £3,000,000, 82 MILES |
 
 ## How to use
 
@@ -15,4 +15,4 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, look, prom
 
 To make your own story, keep the structure and change the content: the scene, the one red object, the label, the paper actions. Keep the style block, the palette law, the closer form, the motion lock and the guards unchanged.
 
-Live status: the pack was produced in full on the VideoExpress **dev** server on 2026-12-21; three beats were changed afterwards to fix defects and have not been re-rendered. Not yet verified: the production server, Vertical 9:16, films longer than 1 minute.
+Live status: the pack was produced in full on the VideoExpress **dev** server on 2026-12-21 with rc1 prompts; the rc3 prompts in the file (static labels, one reveal, no arrival of anything already in the image, content guards) have not been re-rendered. Not yet verified: the production server, Vertical 9:16, films longer than 1 minute.

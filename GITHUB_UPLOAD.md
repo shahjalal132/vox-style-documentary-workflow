@@ -1,11 +1,11 @@
-# Putting v4.0.0-rc2 on GitHub
+# Putting v4.0.0-rc3 on GitHub
 
 Repo: https://github.com/shahjalal132/vox-style-documentary-workflow
 
 The short prompt loads `PLAYBOOK.md` from the raw link without a login, so the repo must be **public** (or the playbook supplied another way):
 `https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/PLAYBOOK.md`
 
-This is **VOX Style Video Workflow** v4.0.0-rc2: a release candidate for VideoExpress 4.0, tested on the dev server only. It replaces the earlier two-file workflow (VideoExpress 3.5).
+This is **VOX Style Video Workflow** v4.0.0-rc3: a release candidate for VideoExpress 4.0, tested on the dev server only. It replaces the earlier two-file workflow (VideoExpress 3.5).
 
 The playbook is also published in four parts, for agents whose browser cuts the full page off. They must be online at these raw links (the `playbook/` folder on `main`):
 - `https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-1-rules-intake-plan.md`
@@ -34,6 +34,8 @@ vox-style-documentary-workflow/
 ├── docs/
 │   ├── community-entry.md  ← paste into the DualUp community page
 │   └── troubleshooting.md  ← how to run it + symptom → fix
+├── tools/
+│   └── split_playbook.py   ← regenerates playbook/ from PLAYBOOK.md (python tools/split_playbook.py .)
 ├── playbook/               ← PLAYBOOK.md in four parts
 │   ├── part-1-rules-intake-plan.md
 │   ├── part-2-look-and-narration.md
@@ -54,7 +56,7 @@ vox-style-documentary-workflow/
 ## (b) Upload steps
 
 1. Review the diff against the current `main`.
-2. Copy the files above into the repo, commit with a message that names the version (for example `v4.0.0-rc2: ...`) and push to `main`.
+2. Copy the files above into the repo, commit with a message that names the version (for example `v4.0.0-rc3: ...`) and push to `main`.
 3. Check that the five raw links (PLAYBOOK.md and the four parts) open without login and that each ends with its end marker.
 4. Test the short prompt in a fresh chat on the dev server (or production once verified).
 5. Add the thumbnail under `assets/thumbnail/` and fill the community page from `docs/community-entry.md`.

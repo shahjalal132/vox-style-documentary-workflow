@@ -94,7 +94,7 @@ Update it after each accepted generation, each finished editing stage and before
 
 ```
 RESUME: The Great Stink (started 2026-12-21 14:05)
-Playbook: PLAYBOOK.md v4.0.0-rc2 (or the four part links)
+Playbook: PLAYBOOK.md v4.0.0-rc3 (or the four part links)
 Film: 16:9, 1 minute, 11 beats.
 Project: The Great Stink - VOX
 Narration: My AI Audio, "London, June 1858. The summer is…" (Tyler Brooks, 64.2 s)
