@@ -4,7 +4,7 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, look, prom
 
 | Pack | File | Ratio | Length | Beats | Labels |
 |---|---|---|---|---|---|
-| The Great Stink, London 1858 | [the-great-stink-1858.md](the-great-stink-1858.md) | Landscape 16:9 | 1 minute (64.2 s narration) | 11 | JUNE 1858, CHLORIDE OF LIME, CHOLERA, £3,000,000, 82 MILES |
+| The Great Stink, London 1858 *(v4.0.0-rc1)* | [the-great-stink-1858.md](the-great-stink-1858.md) | Landscape 16:9 | 1 minute (64.2 s narration) | 11 | JUNE 1858, CHLORIDE OF LIME, CHOLERA, £3,000,000, 82 MILES |
 
 ## How to use
 

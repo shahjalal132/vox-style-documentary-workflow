@@ -1,10 +1,10 @@
-# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc1)
+# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc2)
 
 **Give a story idea (or your own script) and get back a short explainer documentary in a hand-cut paper-collage look: torn paper, halftone cutouts, masking tape, rubber stamps and one hot red accent, animated in small stop-motion steps, with Tyler Brooks narration, exported as a finished video.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It writes the script, makes the narration with the CloneVoice integration, splits the story into beats, makes one collage image and one silent animated clip per beat, assembles the timeline, cuts every beat to the narration and exports. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc1, 2026-12-21).** Rewritten for VideoExpress 4.0. The app steps, the collage look and the prompt form were tested end to end on the **dev server only** (The Great Stink, London 1858, 64.2 s, 11 beats). Production has not been checked yet, and the beat-cut method is new in this version. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
+> **Status: release candidate (v4.0.0-rc2, 2026-12-21).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Great Stink`, London 1858, 64.2 s, 11 beats; `The Great Molasses Flood`, Boston 1919, 200.28 s, 32 beats — **rc2** adds the empty-start reveal rule after QA showed labels already visible on frame 0). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
 
 **Community page:** VOX Style Video Workflow (see [docs/community-entry.md](docs/community-entry.md))
 

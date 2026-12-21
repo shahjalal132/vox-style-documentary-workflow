@@ -9,7 +9,7 @@ This is one part of the full playbook. All four parts together equal PLAYBOOK.md
 
 Write every image prompt in this order:
 
-1. **Scene.** One hero element dominating the frame, one to three supporting elements, every printed label with its exact text and its paper carrier (stamp box, typewriter strip, torn headline, price tag), and "generous negative space". Name the one red object: "The [object] is the hot red accent."
+1. **Scene.** One hero element dominating the frame, one to three supporting elements, and "generous negative space". Name the one red object: "The [object] is the hot red accent." **Empty-start rule (for reveal beats):** if the video clip brings a date, label, stamp, pin or strip **onto** the paper, leave that spot **empty tan craft paper** in the opening image (`"empty tan paper space on the right; no label, date or stamp yet"`) and describe the reveal only in the video prompt. Never put a stamp or label in the opening image and then ask the video to drop, slide, stamp or thump it on — it is already there on frame 0 and awkwardly reappears. (If a label must stay locked in the image for crisp spelling, keep it in the image and avoid arrival verbs in the video prompt.)
 2. **Style block** (copy it, adapting nothing but the scene words):
    > Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows.
 3. **Palette law** (copy it):
@@ -21,7 +21,9 @@ Write every image prompt in this order:
 
 ### 3b. Labels
 
-A label is welcome when a date, name, number or verdict carries the beat ("JUNE 1858", "£3,000,000", "82 MILES", "CHOLERA"). Keep it to one label per image, one to three words, in capitals, on a paper carrier. Write its exact text both in the scene and in the closer. Labels like these came out legible and survived the animation in testing; a longer label can come out slightly garbled, which is acceptable with a one-line note.
+A label is welcome when a date, name, number or verdict carries the beat ("JUNE 1858", "£3,000,000", "82 MILES", "CHOLERA"). Keep it to one label per image, one to three words, in capitals, on a paper carrier.
+- **Reveal beat (default):** leave the label's spot **empty tan craft paper** in the image prompt (`no text.` in the closer) and press/stamp/drop the exact label text in the video prompt.
+- **Static-label beat (when exact spelling in frame 0 matters most):** include the exact label text in both the scene and the closer, and do **not** use arrival verbs (`slides in`, `drops`, `thumps down`, `appears`) in the video prompt — use only camera pan, gentle push-in or subtle paper movement on what is already there.
 
 ### 3c. One red accent
 

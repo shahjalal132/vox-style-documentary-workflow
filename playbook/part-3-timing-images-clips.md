@@ -21,7 +21,7 @@ Look at the browser tab first (rule 9). Open right rail **Create with AI → Cre
 ### 6b. Per beat, in story order
 
 1. **Image.** Confirm the ratio. Paste the beat's image prompt into **Image Prompt** and read it back. Set the image settings (3e). Re-check **Automatically enhance my image prompt** is OFF. Click **Create Image** once and wait (about 30 to 70 seconds) until the new image appears in the dialog's result strip.
-2. **Look at the image** at a readable size: the hero element, the label text, exactly one red object, no extra person, no modern intruders in a period scene. Regenerate once only for a clear failure (wrong subject, unreadable or wrong label, a second red object that changes the meaning, a duplicate person, an anachronism the beat depends on). Otherwise accept it; small blemishes ship with a one-line note.
+2. **Look at the image** at a readable size: the hero element, empty tan space where any revealed label/stamp/pin will land (or crisp label text on a static-label beat), exactly one red object, no extra person, no modern intruders in a period scene. Regenerate once only for a clear failure (wrong subject, premature label on a reveal beat, unreadable or wrong label, a second red object that changes the meaning, a duplicate person, an anachronism the beat depends on). Otherwise accept it; small blemishes ship with a one-line note.
 3. **Select the image.** The result strip **advances on its own** every few seconds. Click the beat's image so it is the selected slide **right before** Create Video, and check the selected thumbnail is this beat's image. This matters: Create Video animates whatever slide is selected at that moment.
 4. **Clip.** Paste the beat's video prompt into **Video and Audio Prompt** and read it back. Set the clip settings (3e), with Manual Video Length at the beat's planned seconds (move the slider, then read the shown value). Check public gallery is OFF. Click **Create Video** once.
 5. Record the beat in the ledger and go straight on to the next beat's image while clips render. You do not have to wait for a clip before starting the next image.
@@ -36,8 +36,8 @@ Open **Media Library → My AI Videos** once every five beats. Each submitted be
 
 Write each clip as one flowing present-tense paragraph. No timestamps, no "Shot 1" labels, no seconds, no bullet lists and no footer: the app rewrites every image-to-video prompt, and timing text has no visible effect.
 
-1. Start with: "Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is."
-2. The first shot: its camera (static wide, close-up, overhead, restrained push or pan) and one simple paper action.
+1. Start with: "Use the supplied image as the opening frame." (For a static-label beat, add "and keep every paper cutout, label and colour exactly as it is.")
+2. The first shot: its camera (static wide, close-up, overhead, restrained push or pan) and one simple paper action. **Never contradict frame 0:** animate only a reveal into **empty** space from the opening image; if an element or label is already visible on frame 0, do not write that it slides in, drops, rises or thumps down.
 3. Each next shot starts with "Hard cut to a (shot type) of…" and continues from where the last one ended. Use **two shots for a clip under 6 seconds and three for 6 to 10 seconds**.
 4. The **motion lock** (copy it): "Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears."
 5. The **final frame**: "The clip ends on (the resolved arrangement)."
@@ -45,18 +45,18 @@ Write each clip as one flowing present-tense paragraph. No timestamps, no "Shot 
 
 Add the content guards (3d) where they apply. Refer to a label by its text in capitals. Keep all production metadata out of the prompt: no beat numbers, titles, IDs, file names or URLs.
 
-### Worked example (beat 7 of the tested production, three shots)
+### Worked example (reveal beat: empty opening image → stamp pressed in)
 
-Image prompt:
+Image prompt (opening frame — **empty space for the stamp**):
 
 ```text
-A halftone cutout Victorian doctor in a top hat holds a handkerchief to his nose, a dark torn-paper cloud of foul air swirling around him, and below a row of small paper grave markers on tan ground, a rubber-stamped box reading "CHOLERA", generous negative space. The CHOLERA stamp is the hot red accent. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text beyond "CHOLERA". Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
+A halftone cutout Victorian doctor in a top hat holds a handkerchief to his nose, a dark torn-paper cloud of foul air swirling around him, and below a row of small paper grave markers on tan ground, with an empty blank tan craft-paper space on the right waiting for a stamp, generous negative space. Style: hand-cut documentary paper collage adapted to this scene, with torn paper edges, halftone newsprint cutouts with rough scissor cuts, strips of masking tape, rubber-stamp marks, visible print grain and paper fibre, matte flat documentary lighting with soft cutout shadows. Palette: desaturated tan, ink black and halftone grey, with exactly one hot red accent and a restrained mustard yellow secondary. NOT digital illustration, NOT cartoon, NOT 3D render, NOT glossy, no gradients, no clutter, no watermark, no logos, no text. Premium Vox-style investigative documentary collage, 16:9, ultra-detailed, 8K.
 ```
 
 Video and Audio Prompt (8 seconds):
 
 ```text
-Use the supplied image as the opening frame and keep every paper cutout, label and colour exactly as it is. A static wide shot: the dark paper cloud slides around the doctor in stepped stop-motion. Hard cut to a close-up of the doctor raising his handkerchief in two small paper movements. Hard cut to a medium shot tilting down to the grave markers as the red CHOLERA stamp thumps down beside them. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears. The clip ends on the doctor in the cloud above the row of grave markers, the stamp settled. Hand-cut paper collage style throughout. No dialogue, no voices.
+Use the supplied image as the opening frame. A static wide shot: the dark paper cloud drifts slowly around the doctor in stepped stop-motion while the blank tan space on the right remains empty. Hard cut to a close-up of the doctor raising his handkerchief in two small paper movements. Hard cut to a medium shot tilting down to the blank tan space beside the grave markers as a hot red rubber stamp reading "CHOLERA" thumps down cleanly into the empty space. Everything moves in small stop-motion steps of rigid paper with visible print grain; every cutout keeps its outline and nothing morphs or turns into something else; no new text appears beyond "CHOLERA". The clip ends on the doctor in the cloud above the row of grave markers with the red CHOLERA stamp settled. Hand-cut paper collage style throughout. No dialogue, no voices.
 ```
 
 A complete production with every prompt written out is in `examples/`.

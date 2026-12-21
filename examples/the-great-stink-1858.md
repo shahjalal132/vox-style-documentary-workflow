@@ -2,6 +2,8 @@
 
 A complete production built to `PLAYBOOK.md` v4.0.0-rc1. Every prompt is written out in full.
 
+> **Made with v4.0.0-rc1.** Uses the earlier finished-frame image rule (labels/stamps already visible on frame 0). In **v4.0.0-rc2**, reveal beats leave empty tan craft paper in the opening image and press the label/stamp in during the video.
+
 **Status.** This story was produced end to end on the VideoExpress **dev** server on 2026-12-21: narration 64.2 s, 11 images and 11 clips, export 1920×1080, 64.25 s. The images used the prompts below. The test clips used the previous timed prompt format; the video prompts below are the same actions in the new one-paragraph form (beats 3 and 7 were also rendered in this form, with the same or better results). Beats 4, 10 and 11 were changed after the test to fix defects seen in it (a morphing disc, tunnels bricked shut, a duplicate figure, a modern car); those changes have not been re-rendered yet.
 
 ## Intake

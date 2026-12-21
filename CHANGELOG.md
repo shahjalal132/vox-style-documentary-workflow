@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.0-rc2 (2026-12-21): empty-start rule for animated reveals
+
+- **What changed and why:** Added the **empty-start rule** (PLAYBOOK 3a, 3b, 6b, 6d, worked example, Section 9; synced to loaders, compact, skill, reference and troubleshooting). During QA of the 3-minute dev-server run (**The Great Molasses Flood**, Boston 1919, 200.28 s, 32 beats, 2026-12-21), frames showed dates/labels/pins already visible on frame 0 (`JAN 15, 1919`, `NORTH END`, `2.3M GALLONS`, `MUNITIONS`) while the video prompt used arrival verbs (`slides in`, `drops down`, `thumps down`), causing awkward re-appearances or static zooms. Opening images for reveal beats now leave **empty tan craft paper** where the revealed label/stamp/pin will land (`no text.`), and the video presses it in; static-label beats keep exact text in frame 0 and drop all arrival verbs.
+- **Verified quirks:** Regenerated 3 garbled/misspelled labels (B9 `PAINTED`, B11 `THAW`, B12 `40°F`); kept B21 Attempt 1 (`21 LOST`); one video render (B14) stuck at `99%` and succeeded on regeneration; exact pixel-aligned manual beat-cutting completed across all 32 beats (`0..16022 px`).
+- **Not yet verified:** The new empty-start reveal rule on fresh generations (watch for text spelling accuracy when the video model generates the revealed label from empty paper), the production server, Vertical 9:16, and human listening review of Tyler Brooks pronunciation.
+
 ## 4.0.0-rc1 (2026-12-21): rewrite for VideoExpress 4.0 in the playbook layout
 
 The VOX-style documentary workflow, rebuilt for VideoExpress 4.0 and packaged like the other playbook repos (a short `SYSTEM_PROMPT.md` loader, a full `PLAYBOOK.md` with an END OF PLAYBOOK marker, four part files, ChatGPT setup, compact prompt, agent files, docs, an example and a skill). The previous two-file workflow (VideoExpress 3.5 interface) is replaced; its collage look, four-part image prompt, label rules, audio-first beat idea and export settings are kept.

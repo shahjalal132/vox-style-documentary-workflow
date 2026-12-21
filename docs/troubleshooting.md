@@ -53,7 +53,8 @@ When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 8,500 characters) i
 |---|---|
 | The image doesn't look like paper collage (glossy, 3D, cartoon) | Image Type must be **Other** with Creative mode on and the image enhancer off; the prompt keeps all four parts (scene, style, palette, closer). Regenerate once. |
 | Two red objects, or the red is on the wrong thing | Name the one red object in the scene and give other details black or mustard on purpose. Regenerate once. |
-| A label is garbled | Keep labels to one to three words in capitals on a paper carrier, with the same text in the closer. Regenerate once; a small blemish can stay. |
+| A label, date or stamp is already on frame 0 and then reappears | Opening-frame contradiction. Either regenerate the opening image with empty tan paper where the label will land (no text yet) and press it in during the video, or keep the labeled image and remove arrival verbs (`slides in`, `drops`, `thumps down`, `appears`). |
+| A label is garbled | Keep labels to one to three words in capitals on a paper carrier; regenerate once. If the video model garbles text during a reveal, switch that beat to a static-label image with no arrival verbs. |
 | A modern car or sign in a historical scene | Add "no cars, no modern vehicles, no modern signs" and regenerate once. |
 | A second copy of a person appears in a clip | Write "exactly one man, the only person in the picture" in the image and "he stays the only person; no copy of him appears" in the video prompt, then regenerate that clip once. |
 | A clip does the opposite of the story (fills, closes or removes something) | State the direction of change and what stays ("the openings stay open and dark") and regenerate once. |
