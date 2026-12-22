@@ -1,10 +1,10 @@
-# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc3)
+# VOX Style Video Workflow: VideoExpress 4.0 (v4.0.0-rc4)
 
 **Give a story idea (or your own script) and get back a short explainer documentary in a hand-cut paper-collage look: torn paper, halftone cutouts, masking tape, rubber stamps and one hot red accent, animated in small stop-motion steps, with Tyler Brooks narration, exported as a finished video.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It writes the script, makes the narration with the CloneVoice integration, splits the story into beats, makes one collage image and one silent animated clip per beat, assembles the timeline, cuts every beat to the narration and exports. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc3, 2026-12-21).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Great Stink`, London 1858, 64.2 s, 11 beats; `The Great Molasses Flood`, Boston 1919, 200.28 s, 32 beats — **rc2** added the empty-start reveal rule after QA showed labels already visible on frame 0; **rc3** makes the reveal rule consistent and keeps labels with digits or symbols in the image). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
+> **Status: release candidate (v4.0.0-rc4, 2026-12-21).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Great Stink`, London 1858, 64.2 s, 11 beats; `The Great Molasses Flood`, Boston 1919, 200.28 s, 32 beats — **rc2** added the empty-start reveal rule after QA showed labels already visible on frame 0; **rc3** makes the reveal rule consistent and keeps labels with digits or symbols in the image). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
 
 **Community page:** VOX Style Video Workflow (see [docs/community-entry.md](docs/community-entry.md))
 
@@ -14,10 +14,10 @@ Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/).
 2. Open a **new chat that can control a browser** (details in [CHATGPT_SETUP.md](CHATGPT_SETUP.md) and [docs/troubleshooting.md](docs/troubleshooting.md)):
    - **ChatGPT desktop app, Mac or Windows (recommended for ChatGPT):** pick **Work** and use the app's **built-in browser**. First set **Settings → General → Permissions → Full access** and choose Full access in the chat's permissions menu. Without it the browser automation can't start. The prompt's first message walks you through this.
    - **ChatGPT web or mobile:** pick **Work** and ask ChatGPT to use its **cloud browser**. It has its own session, so you take over the browser to sign in to VideoExpress there.
-   - **ChatGPT Project:** add [PLAYBOOK.md](PLAYBOOK.md) as a Project source and the short loader from [CHATGPT_SETUP.md](CHATGPT_SETUP.md) as the Project instructions.
-   - **Codex with browser control:** open this repo and ask it to follow PLAYBOOK.md.
+   - **ChatGPT Project:** add [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) as a Project source and the short loader from [CHATGPT_SETUP.md](CHATGPT_SETUP.md) as the Project instructions.
+   - **Codex with browser control:** open this repo and ask it to follow SYSTEM_PROMPT.md.
    - **Claude:** Claude in Chrome, or the Claude desktop app's built-in browser.
-3. **Paste the short prompt** from [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (everything below the line). It tells the AI to open the full [PLAYBOOK.md](PLAYBOOK.md) from this public repo in its browser. No GitHub login is needed. If the page comes back cut off, the AI loads the same playbook in four parts (see Files below).
+3. **Paste the system prompt** from [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (everything below the line). It is one standalone prompt with every instruction; nothing else needs to be loaded.
 4. **Answer the four questions** (or fill in the lines at the end of the prompt):
 
    | Question | Default |
@@ -49,11 +49,8 @@ Routine creative and production steps need no approval from you. The agent comes
 
 | File | Use it for |
 |---|---|
-| [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) | **The prompt to paste.** Short, and loads PLAYBOOK.md from GitHub. Also what goes on the community page |
-| [PLAYBOOK.md](PLAYBOOK.md) | **The full instructions** the AI reads from GitHub (or from a Project source). Its last line is the END OF PLAYBOOK marker. Edit this to update every user at once |
-| `playbook/` part files | The same playbook in four parts, for when the full page comes back cut off: [part 1](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-1-rules-intake-plan.md) (Sections 0–2), [part 2](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-2-look-and-narration.md) (3–4), [part 3](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-3-timing-images-clips.md) (5–6), [part 4](https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-4-edit-deliver-troubleshoot.md) (7–9) |
+| [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) | **The prompt to paste: all the instructions in one file** (Sections 0–9). Also what goes on the community page |
 | [CHATGPT_SETUP.md](CHATGPT_SETUP.md) | **ChatGPT:** the four routes (desktop built-in browser, cloud browser, Project, Codex), the Full access setting, the Project loader and where each prompt goes |
-| [PROMPT_COMPACT.md](PROMPT_COMPACT.md) | About 9,300 characters: a backup reference file next to PLAYBOOK.md in a Project, or a paste when GitHub is unreachable. Too long for Custom Instructions |
 | [examples/the-great-stink-1858.md](examples/the-great-stink-1858.md) | A complete production, every prompt written out: "The Great Stink", Landscape, 1 minute, 11 beats |
 | [skills/vox-style-video-workflow/](skills/vox-style-video-workflow/) | Agent Skill version with the VideoExpress UI map, the collage look and prompt guide, and the narration/timing/timeline guide |
 | [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Auto-loaded by Codex / Claude Code: read the instructions, run nothing, do the work in the browser |
@@ -63,7 +60,7 @@ Routine creative and production steps need no approval from you. The agent comes
 | [GITHUB_UPLOAD.md](GITHUB_UPLOAD.md) | How to put this version into the GitHub repo |
 
 ## Make a ChatGPT Project or Claude Project (optional)
-Add [PLAYBOOK.md](PLAYBOOK.md) as a Project file (source) and put the short loader from [CHATGPT_SETUP.md](CHATGPT_SETUP.md) in the Project instructions. Then every new chat in the Project can read the full playbook and resume an unfinished production from its checkpoint. [PROMPT_COMPACT.md](PROMPT_COMPACT.md) can sit next to it as a backup file. Don't put either full prompt in ChatGPT's Custom Instructions. (Custom GPTs are being retired; use a Project instead.)
+Add [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) as a Project file (source) and put the short loader from [CHATGPT_SETUP.md](CHATGPT_SETUP.md) in the Project instructions. Then every new chat in the Project can read the full instructions and resume an unfinished production from its checkpoint. Don't put the full prompt in ChatGPT's Custom Instructions. (Custom GPTs are being retired; use a Project instead.)
 
 ## Good to know
 - Each image and video generation uses your VideoExpress credits. A 1-minute film is about 11 images plus 11 clips, the narration and a few retries; a 5-minute film is about five times that.

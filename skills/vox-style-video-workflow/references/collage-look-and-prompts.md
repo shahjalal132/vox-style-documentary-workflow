@@ -1,6 +1,6 @@
 # Collage look, labels, guards and prompt forms
 
-The look and the two prompt forms of the VOX Style Video workflow (PLAYBOOK Sections 3 and 6). Seen live on the VideoExpress dev server on 2026-12-21.
+The look and the two prompt forms of the VOX Style Video workflow (system prompt Sections 3 and 6). Seen live on the VideoExpress dev server on 2026-12-21.
 
 ## Settings
 - Images: Image Type **Other** (never Human or Photorealistic), **Use Creative mode ON**, **Automatically enhance my image prompt OFF** (re-check right before each Create Image; editing the prompt can tick it again), Use Consistent Character OFF, public gallery OFF.

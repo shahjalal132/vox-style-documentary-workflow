@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.0.0-rc4 (2026-12-22): one standalone system prompt
+
+### Changed
+- **`SYSTEM_PROMPT.md` now holds every instruction** (Sections 0–9). The prompt no longer opens a playbook from GitHub, so it works the same when pasted into a chat, added to a Project or copied from the community page.
+- **Removed** `PLAYBOOK.md`, the four `playbook/` part files, `PROMPT_COMPACT.md` and `tools/split_playbook.py`; every file now points to `SYSTEM_PROMPT.md`.
+- The instruction text is the same as v4.0.0-rc3, apart from wording that referred to the playbook files.
+
 ## 4.0.0-rc3 (2026-12-21): consistent reveal rule
 
 Fixes contradictions an agent copying the rc2 text word for word would hit. Not re-tested on the app.

@@ -23,13 +23,13 @@ Give a story idea or your own script and your AI makes a short explainer documen
 
 - A **VideoExpress account**, signed in at https://app.videoexpress.ai/
 - Your **CloneVoice account connected** in your VideoExpress profile (you add the key yourself; the AI never types keys)
-- A **chat that can operate a browser**: the **ChatGPT desktop app** (Mac or Windows; pick **Work** where Chat and Work are separate tabs; built-in browser; recommended), ChatGPT on the web with its **cloud browser** (sign in to VideoExpress inside that browser), **Codex** with browser control (open the repo and ask it to follow PLAYBOOK.md), or **Claude** (Claude in Chrome or the desktop app's built-in browser)
+- A **chat that can operate a browser**: the **ChatGPT desktop app** (Mac or Windows; pick **Work** where Chat and Work are separate tabs; built-in browser; recommended), ChatGPT on the web with its **cloud browser** (sign in to VideoExpress inside that browser), **Codex** with browser control (open the repo and ask it to follow SYSTEM_PROMPT.md), or **Claude** (Claude in Chrome or the desktop app's built-in browser)
 - **ChatGPT on Mac/Windows: Full access.** ChatGPT **Settings → General → Permissions** → **Full access**, then choose Full access in the chat's permissions menu. The prompt's first message walks you through this.
 
 ## Steps
 
 1. **Connect CloneVoice** in your VideoExpress profile and sign in to https://app.videoexpress.ai/.
-2. **Open a new chat that can operate a browser** (ChatGPT desktop: a Work chat) and **paste the short system prompt below.** It tells the AI to open the full playbook from the public GitHub repo, or its four parts if the page comes back cut off. No GitHub login is needed.
+2. **Open a new chat that can operate a browser** (ChatGPT desktop: a Work chat) and **paste the system prompt below.** It holds every instruction; nothing else needs to be loaded.
 3. **Answer its four questions:** the idea or script (or a genre, "surprise me", "give me ideas"), the narrator (default Tyler Brooks), the ratio and the length in minutes. Or fill in the lines at the bottom of the prompt before you send it.
 4. **That's it.** The AI writes the script, makes the narration and every beat, assembles and cuts the timeline, saves the project under its own name and exports it, posting a progress checkpoint along the way so a stopped session can resume. It asks you to take over the browser only to sign in, verify or click a one-time Terms screen, and it pauses for any confirmation your AI app itself requires.
 5. **Get the film** from **My Videos** in VideoExpress (hosted for up to 50 days). The AI does not download it.
@@ -49,4 +49,3 @@ https://github.com/shahjalal132/vox-style-documentary-workflow/blob/main/SYSTEM_
 ## Links
 
 - Repository: https://github.com/shahjalal132/vox-style-documentary-workflow
-- Playbook: https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/PLAYBOOK.md

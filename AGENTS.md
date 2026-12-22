@@ -3,10 +3,10 @@
 This repository is a **prompt package**: **VOX Style Video Workflow**. It makes one short explainer documentary in a hand-cut paper-collage look with narration in VideoExpress 4.0. It contains no software.
 
 ## What to do
-1. Read `PLAYBOOK.md` (the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files listed at the top of `PLAYBOOK.md` instead.
+1. Read `SYSTEM_PROMPT.md` (everything below the line is the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its instructions end with the END OF SYSTEM PROMPT marker.
 2. Do all production work in the VideoExpress web app (https://app.videoexpress.ai/) with your **browser tool**.
 3. You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user in the chat. Useful: `examples/` (a finished production to imitate) and `skills/vox-style-video-workflow/references/` (UI click map, collage look and prompt guide, narration/timing/timeline guide).
-4. Post a checkpoint in the chat at least every five beats and after the last clip (PLAYBOOK Section 2c).
+4. Post a checkpoint in the chat at least every five beats and after the last clip (system prompt Section 2c).
 
 ## What NOT to do
 - Do not run any commands, scripts, tests, installs, linters, Python, Node or shell.

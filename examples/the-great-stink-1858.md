@@ -1,6 +1,6 @@
 # Example: The Great Stink, London 1858 (Landscape 16:9, 1 minute, 11 beats)
 
-A complete production built to `PLAYBOOK.md` v4.0.0-rc3. Every prompt is written out in full. It shows all three kinds of beat: **static label** (the label is drawn into the image and the clip only moves what is already there), **reveal** (the image leaves empty tan paper and the clip presses the label in) and **no label**.
+A complete production built to `SYSTEM_PROMPT.md` v4.0.0-rc3. Every prompt is written out in full. It shows all three kinds of beat: **static label** (the label is drawn into the image and the clip only moves what is already there), **reveal** (the image leaves empty tan paper and the clip presses the label in) and **no label**.
 
 **Status.** This story was produced end to end on the VideoExpress **dev** server on 2026-12-21 with v4.0.0-rc1 prompts: narration 64.2 s, 11 images and 11 clips, export 1920×1080, 64.25 s. The prompts below are the rc3 versions and have **not been re-rendered** yet. What changed since that run:
 - Video prompts no longer make anything "arrive" that is already in the opening image (rc2 rule): the old prompts dropped the sun, slid the houses in, crossed out days already crossed out and unrolled an arrow already there.
@@ -42,9 +42,9 @@ Pace weight = words + 3 per sentence end + 1.5 per comma, colon, semicolon or da
 | 10 | Eighty-Two Miles | His plan: eighty-two miles of brick sewers to carry the filth east, away from the city, | 20.5 | 50.9–57.6 | 8 | static label (82 MILES) | 50.95 |
 | 11 | Still Flowing | built wider than anyone thought necessary. And London still flushes into his tunnels today. | 20 | 57.6–64.2 | 8 | no label | 57.65 |
 
-The estimate is within about 1.5 s of the real starts. On the timeline each cut moves to the nearest visible pause (PLAYBOOK 7b), which in this script is the sentence or comma break that ends each beat.
+The estimate is within about 1.5 s of the real starts. On the timeline each cut moves to the nearest visible pause (system prompt Section 7b), which in this script is the sentence or comma break that ends each beat.
 
-Label forms follow PLAYBOOK 3b: JUNE 1858, £3,000,000 and 82 MILES have digits or symbols and CHLORIDE OF LIME has several words, so they stay in the image; CHOLERA is one short word and is revealed.
+Label forms follow system prompt Section 3b: JUNE 1858, £3,000,000 and 82 MILES have digits or symbols and CHLORIDE OF LIME has several words, so they stay in the image; CHOLERA is one short word and is revealed.
 
 ## Settings
 

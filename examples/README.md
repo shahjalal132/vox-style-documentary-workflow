@@ -1,6 +1,6 @@
 # Example packs
 
-Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, look, prompt forms and timeline steps. Every prompt is written out in full, with the style block, palette law and closer spelled out every time, so nothing has to be filled in from memory.
+Copy-ready productions built exactly to `SYSTEM_PROMPT.md`: same sections, look, prompt forms and timeline steps. Every prompt is written out in full, with the style block, palette law and closer spelled out every time, so nothing has to be filled in from memory.
 
 | Pack | File | Ratio | Length | Beats | Labels |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, look, prom
 ## How to use
 
 1. **Connect CloneVoice** in your VideoExpress profile.
-2. **Make the narration** first (PLAYBOOK Section 4) and read its length A. Recompute the beat times and clip lengths (Section 5) if A differs from the pack's.
+2. **Make the narration** first (system prompt Section 4) and read its length A. Recompute the beat times and clip lengths (Section 5) if A differs from the pack's.
 3. **Open Create with AI → Create Video From Prompt** and set the ratio. Per beat: paste the **Image Prompt**, set the image settings, **Create Image**, look at it, click that image, paste the **Video and Audio Prompt**, set the clip settings and length, **Create Video** once.
 4. **Assemble, cut each beat and export** (Section 7).
 

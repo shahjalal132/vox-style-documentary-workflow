@@ -1,6 +1,6 @@
 # Narration, beat timing, timeline cuts and export
 
-PLAYBOOK Sections 4, 5 and 7. Seen live on the VideoExpress dev server on 2026-12-21 unless marked "not verified".
+system prompt Sections 4, 5 and 7. Seen live on the VideoExpress dev server on 2026-12-21 unless marked "not verified".
 
 ## Narration (once, then locked)
 - Import Media Text to Speech → Text to Speech Integration → CloneVoice.ai → Category **System** → Language **English** → **Tyler Brooks** (first one if listed twice) → Boost Similarity on → paste the whole script → **Import Speech** once. Saved to **My AI Audio** (64.2 s of speech took about 20 seconds). Pause any autoplay.

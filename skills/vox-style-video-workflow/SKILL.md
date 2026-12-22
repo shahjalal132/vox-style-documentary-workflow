@@ -1,18 +1,14 @@
 ---
 name: vox-style-video-workflow
-description: VOX Style Video Workflow (v4.0.0-rc3). Make a short explainer documentary in a hand-cut paper-collage look (torn paper, halftone cutouts, masking tape, rubber stamps, one hot red accent, stop-motion paper movement) end to end in the VideoExpress 4.0 web app with a browser: script, Tyler Brooks narration through the CloneVoice integration, one collage image and one silent clip per beat (empty-start reveal rule for animated labels/stamps), every beat cut to its narration, and an export. Use when the user asks for a VOX-style, paper-collage or explainer documentary video in VideoExpress.
+description: VOX Style Video Workflow (v4.0.0-rc4). Make a short explainer documentary in a hand-cut paper-collage look (torn paper, halftone cutouts, masking tape, rubber stamps, one hot red accent, stop-motion paper movement) end to end in the VideoExpress 4.0 web app with a browser: script, Tyler Brooks narration through the CloneVoice integration, one collage image and one silent clip per beat (empty-start reveal rule for animated labels/stamps), every beat cut to its narration, and an export. Use when the user asks for a VOX-style, paper-collage or explainer documentary video in VideoExpress.
 ---
 
 # VOX Style Video Producer in VideoExpress 4.0
 
-The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/PLAYBOOK.md). Follow it exactly. It is self-contained. Its last line is the end marker `END OF PLAYBOOK — VOX Style Video Workflow — v4.0.0-rc3 — Sections 0–9 complete.` If the full page comes back cut off (you cannot see the end marker), load the four parts instead, and reload one at its stage or after a context summary:
-- https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-1-rules-intake-plan.md (Sections 0–2)
-- https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-2-look-and-narration.md (Sections 3–4)
-- https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-3-timing-images-clips.md (Sections 5–6)
-- https://raw.githubusercontent.com/shahjalal132/vox-style-documentary-workflow/main/playbook/part-4-edit-deliver-troubleshoot.md (Sections 7–9)
+The full recipe is `../../SYSTEM_PROMPT.md` at the repository root (everything below its line). Follow it exactly. Its instructions end with the marker `END OF SYSTEM PROMPT — VOX Style Video Workflow — v4.0.0-rc4 — Sections 0–9 complete.`
 
 ## The flow
-1. **Intake** (one message, four questions, PLAYBOOK Section 1): idea or script (or a genre, "surprise me", "give me ideas"), narrator (default Tyler Brooks), ratio (default Landscape 16:9), minutes (default 1, maximum 5).
+1. **Intake** (one message, four questions, system prompt Section 1): idea or script (or a genre, "surprise me", "give me ideas"), narrator (default Tyler Brooks), ratio (default Landscape 16:9), minutes (default 1, maximum 5).
 2. **Plan once** (Section 2): script at about 140 words per minute, beats of 3.5–8 s at sentence and comma breaks with a pace weight each, production record and ledger. Post the production card and start.
 3. **Narration first** (Section 4): Import Media → Text to Speech Integration → CloneVoice.ai → System → Tyler Brooks → Import Speech. Measure A. Then locked.
 4. **Beat times** (Section 5): start = A × earlier weights ÷ all weights; clip = beat + 1 s, rounded up, 3–10 s.
@@ -21,7 +17,7 @@ The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https
 7. **Deliver** (Section 8) with the real status. Checkpoints every five beats (Section 2c).
 
 ## Non-negotiables
-1. **Browser for production.** Work at https://app.videoexpress.ai/. You may read the playbook, examples and checkpoints pasted or attached in the chat, stored in the Project, or present in the repository. Run no shell commands, scripts, installs or tests, call no backend services, generate nothing locally and read no unrelated personal files.
+1. **Browser for production.** Work at https://app.videoexpress.ai/. You may read the system prompt, examples and checkpoints pasted or attached in the chat, stored in the Project, or present in the repository. Run no shell commands, scripts, installs or tests, call no backend services, generate nothing locally and read no unrelated personal files.
 2. **No preflight, and confirmations only where required.** No capability audit, readiness check, model verification or cost estimate. Routine creative and production steps need no approval. Respect any confirmation, security or takeover request from your platform or VideoExpress: pause only for that action, then resume from the checkpoint. Never accept legal terms, buy credits, upgrade, change billing or enable public sharing. Never enter an API key, password or code. Never name the generation models or expose internal routes, templates or settings.
 3. **Save Project As under a new name** before any other edit (after the first clip if the editor is empty); never overwrite a project. **Share this in the public gallery** stays OFF everywhere. Never download the export.
 4. **Image-to-video only.** Every clip is made from its beat's inspected collage image, selected right before Create Video (the result strip advances on its own).

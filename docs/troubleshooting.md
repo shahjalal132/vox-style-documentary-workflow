@@ -4,7 +4,7 @@
 This workflow is a prompt package, not software. Agents that try to run commands, scripts or tests in a sandbox crash their browser runtime. The only tool needed is the browser, and the AI makes everything inside the VideoExpress web app.
 
 ## How to run it so this never happens
-Use a chat that can operate a browser, give it the short prompt from `SYSTEM_PROMPT.md`, and answer the four intake questions.
+Use a chat that can operate a browser, give it the system prompt from `SYSTEM_PROMPT.md`, and answer the four intake questions.
 
 ### ChatGPT desktop app, built-in browser (recommended for ChatGPT)
 Mac or Windows. Settings → General → Permissions → **Full access**, then pick Full access in the chat's permissions menu. Pick **Work**, open the built-in browser, sign in to https://app.videoexpress.ai/, paste the prompt. Allow GitHub and VideoExpress when asked.
@@ -13,16 +13,13 @@ Mac or Windows. Settings → General → Permissions → **Full access**, then p
 Pick **Work** where available and ask for its cloud browser. It has its own session: take over the browser to sign in to VideoExpress, then hand control back.
 
 ### ChatGPT Project
-Add `PLAYBOOK.md` as a Project source and the short loader from `CHATGPT_SETUP.md` as the Project instructions. Start each video as a new chat in the Project.
+Add `SYSTEM_PROMPT.md` as a Project source and the short loader from `CHATGPT_SETUP.md` as the Project instructions. Start each video as a new chat in the Project.
 
 ### Codex
-Open the repo in a session with browser control and say: `Follow PLAYBOOK.md and make my VOX-style video.` `AGENTS.md` loads automatically.
+Open the repo in a session with browser control and say: `Follow SYSTEM_PROMPT.md and make my VOX-style video.` `AGENTS.md` loads automatically.
 
 ### Claude
 Claude in Chrome, or the Claude desktop app's built-in browser. `CLAUDE.md` loads in Claude Code.
-
-### Compact version
-When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 9,300 characters) into the chat, or attach it to a Project next to `PLAYBOOK.md`.
 
 ## Symptom → fix
 
@@ -32,8 +29,7 @@ When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 9,300 characters) i
 |---|---|
 | "process launcher failed", "browser-control session exited" (ChatGPT) | Full access is off for this chat. Turn it on (Settings, then the chat's permissions menu), reply `done`; the AI continues from its last checkpoint. |
 | ChatGPT sees the browser but clicks do nothing (Mac) | Allow Screen Recording and Accessibility for ChatGPT in System Settings → Privacy & Security, restart ChatGPT. |
-| The playbook page comes back cut off (no END OF PLAYBOOK line) | Tell it to load the four part links listed at the top of `PLAYBOOK.md`, or attach `PLAYBOOK.md` to the chat. |
-| It can't reach GitHub | Attach `PLAYBOOK.md` or `PROMPT_COMPACT.md` to the chat or Project and say: `Read the attached file and follow it.` |
+| It seems to have forgotten a rule after a long session | Say: `Re-read the system prompt section for this stage and continue.` If the chat lost it, attach `SYSTEM_PROMPT.md` and say: `Read the attached file and continue from the checkpoint.` |
 | It stops to ask you something | If it is a sign-in, verification, Terms, disclaimer or platform confirmation, do that one action yourself and say: `Done. Continue from your last checkpoint.` |
 | VideoExpress shows a sign-in page | Take over the browser, sign in yourself, hand control back. Never paste a password into the chat. |
 | A session stopped partway | Paste the last checkpoint or resume block and say `Resume this production from the checkpoint.` It checks My AI Images, My AI Videos, My AI Audio, saved projects and My Videos before making anything again. |
