@@ -6,6 +6,7 @@
 - **`SYSTEM_PROMPT.md` now holds every instruction** (Sections 0–9). The prompt no longer opens a playbook from GitHub, so it works the same when pasted into a chat, added to a Project or copied from the community page.
 - **Removed** `PLAYBOOK.md`, the four `playbook/` part files, `PROMPT_COMPACT.md` and `tools/split_playbook.py`; every file now points to `SYSTEM_PROMPT.md`.
 - The instruction text is the same as v4.0.0-rc3, apart from wording that referred to the playbook files.
+- **Added rule 16, keep going until the video is delivered,** and a Section 9 row for a closed browser session. A test run stopped after setup, before the first image, because its browser session ended and the agent took "browser only" as a reason to stop. The agent now reopens the browser, checks its ledger and continues; it ends its turn only with the final delivery, a user takeover, or a step that still fails after the Section 9 fixes.
 
 ## 4.0.0-rc3 (2026-12-21): consistent reveal rule
 
